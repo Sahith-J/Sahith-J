@@ -53,10 +53,11 @@ LLMs · MCP · CrewAI · Claude · Ollama
 A Spring Boot REST API for monitoring pipeline executions
 and failure rates, with integration tests and Docker support.
 
-### WooCommerce Private Connector
+### [Interview Prep](https://github.com/Sahith-J/interview-prep)
 
-An AI-powered MCP application built using Python, FastAPI,
-FastMCP, React, and Ollama.
+A personal repository built to organize my technical
+interview preparation, reinforce computer science
+fundamentals, and track my learning journey.
 
 ## Currently Exploring
 
